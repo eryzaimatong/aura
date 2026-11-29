@@ -1,3 +1,8 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/banner-dark.svg">
+  <img src="assets/readme/banner-light.svg" alt="AURA. Python · FastAPI · React · Supabase · MediaPipe. your digital vanity, privacy first" width="100%">
+</picture>
+
 # AURA
 
 **Your digital vanity.** AURA reads a selfie to find your face shape and colour season. That
