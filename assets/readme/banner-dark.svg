@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="AURA. Python · FastAPI · React · Supabase · MediaPipe. your digital vanity, privacy first">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#17122E"/><stop offset="1" stop-color="#0D1117"/></linearGradient>
+<linearGradient id="ln" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#9B8CFF"/><stop offset="1" stop-color="#FF7AA8"/></linearGradient>
+<linearGradient id="glow" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FF7AA8" stop-opacity=".28"/><stop offset="1" stop-color="#9B8CFF" stop-opacity="0"/></linearGradient>
+</defs>
+<style>
+text{font-family:'Segoe UI',Helvetica,Arial,sans-serif}
+.name{font-size:54px;font-weight:700;fill:#F0EEFA;letter-spacing:-1px}
+.role{font-size:19px;fill:#B8B5D6;letter-spacing:.5px}
+.tag{font-size:26px;font-style:italic;fill:url(#ln)}
+.line{fill:none;stroke:url(#ln);stroke-width:4;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1400;stroke-dashoffset:1400;animation:draw 3s ease-out .3s forwards}
+.l2{animation-delay:.8s;opacity:.55}.l3{animation-delay:1.3s;opacity:.45}
+.d{fill:#9B8CFF;opacity:0;animation:pop .6s ease-out forwards}
+.d2{opacity:0;animation:pop2 .6s ease-out .2s forwards}
+.bar{opacity:0;transform-box:fill-box;transform-origin:bottom;transform:scaleY(.2);animation:rise .8s ease-out forwards}
+.bolt{opacity:0;animation:pop2 .8s ease-out 1.2s forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+@keyframes pop{to{opacity:.55}}
+@keyframes pop2{to{opacity:1}}
+@keyframes rise{to{opacity:1;transform:scaleY(1)}}
+@media (prefers-reduced-motion:reduce){.line{animation:none;stroke-dashoffset:0}.d{animation:none;opacity:.55}.d2,.bolt{animation:none;opacity:1}.bar{animation:none;opacity:1;transform:none}}
+</style>
+<rect width="1200" height="320" rx="18" fill="url(#bg)"/>
+<g><path class="line" d="M 930 58 C 1025 58 1038 150 1012 205 C 990 250 960 272 930 272 C 900 272 870 250 848 205 C 822 150 835 58 930 58 Z"/><polyline class="line l2" points="848.0,170.0 885.0,138.0 930.0,176.0 975.0,138.0 1012.0,170.0"/><circle cx="885" cy="138" r="4.5" class="d" style="animation-delay:0.50s"/><circle cx="975" cy="138" r="4.5" class="d" style="animation-delay:0.75s"/><circle cx="930" cy="176" r="4.5" class="d" style="animation-delay:1.00s"/><circle cx="900" cy="226" r="4.5" class="d" style="animation-delay:1.25s"/><circle cx="960" cy="226" r="4.5" class="d" style="animation-delay:1.50s"/><circle cx="848" cy="170" r="4.5" class="d" style="animation-delay:1.75s"/><circle cx="1012" cy="170" r="4.5" class="d" style="animation-delay:2.00s"/><circle cx="930" cy="96" r="4.5" class="d" style="animation-delay:2.25s"/><polyline class="line l3" points="930.0,96.0 930.0,176.0 960.0,226.0"/></g>
+<text x="64" y="128" class="name">AURA</text>
+<text x="66" y="172" class="role">Python · FastAPI · React · Supabase · MediaPipe</text>
+<rect x="66" y="196" width="72" height="4" rx="2" fill="url(#ln)"/>
+<text x="66" y="248" class="tag">your digital vanity, privacy first</text>
+</svg>
